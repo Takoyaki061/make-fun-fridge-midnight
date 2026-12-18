@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "At midnight the fridge offered me three pickles, half a lemon, "
-    "and just enough confidence to call it a charcuterie board."
+    "Opening the fridge at midnight, I found three pickles, half a lemon, "
+    "and the audacity to call it a charcuterie board."
 )
 
 
